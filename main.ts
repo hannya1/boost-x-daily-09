@@ -1,6 +1,7 @@
 // Guard for the 17 December Boost-X entry.
 // Scoring happens on X; this program proves the handed-in list is
-// well formed and mirrors it unchanged into the output folder.
+// well formed, rejects duplicates and below-floor ids, and mirrors
+// the list unchanged into the output folder for the house to read.
 import { copyFileSync, mkdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 
